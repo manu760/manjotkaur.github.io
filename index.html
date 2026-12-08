@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d18">
+  <meta name="description" content="Manjot Kaur — Aspiring Python Developer and Data Science graduate. Projects in machine learning, computer vision and data visualisation.">
+  <title>Manjot Kaur | Python Developer & Data Science</title>
+  <style>
+    :root{--bg:#090d18;--panel:#101827;--panel2:#142034;--text:#edf3ff;--muted:#a2aec2;--line:rgba(171,190,220,.16);--accent:#73e0b2;--blue:#8eafff;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}
+    body{margin:0;color:var(--text);background:radial-gradient(ellipse at 80% 5%,rgba(81,111,190,.16),transparent 32rem),radial-gradient(ellipse at 8% 35%,rgba(65,190,145,.08),transparent 30rem),var(--bg);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .nav-shell{position:sticky;top:0;z-index:20;backdrop-filter:blur(18px);background:rgba(9,13,24,.82);border-bottom:1px solid var(--line)}
+    nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:850;letter-spacing:-.045em;font-size:1.16rem}.brand span{color:var(--accent)}
+    .nav-links{display:flex;align-items:center;gap:26px;color:var(--muted);font-size:.91rem}.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+    .menu-toggle{display:none;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px;padding:8px 12px;font-size:1.1rem}
+    .hero{min-height:660px;display:grid;grid-template-columns:1.18fr .82fr;align-items:center;gap:55px;padding:88px 0 96px}
+    .eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.18em;font-size:.74rem;font-weight:800}
+    h1{font-size:clamp(3.1rem,7vw,6.15rem);letter-spacing:-.075em;line-height:.99;margin:20px 0 24px}
+    h1 .gradient{background:linear-gradient(100deg,var(--accent),#a4c4ff 82%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-copy{color:var(--muted);max-width:600px;font-size:1.08rem}.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:12px;padding:12px 18px;font-weight:750;border:1px solid var(--line);transition:transform .2s,box-shadow .2s,background .2s}
+    .btn:hover{transform:translateY(-3px)}.btn-primary{color:#07130f;background:var(--accent);border-color:var(--accent);box-shadow:0 10px 35px rgba(115,224,178,.17)}.btn-secondary{background:rgba(255,255,255,.035)}
+    .hero-card{position:relative;min-height:390px;border:1px solid var(--line);border-radius:27px;padding:25px;background:linear-gradient(145deg,rgba(22,35,55,.96),rgba(13,20,34,.9));box-shadow:0 28px 90px rgba(0,0,0,.24);overflow:hidden}
+    .hero-card:before{content:"";position:absolute;width:260px;height:260px;border-radius:50%;background:rgba(115,224,178,.17);filter:blur(38px);right:-70px;top:-90px}
+    .window-bar{display:flex;gap:7px;padding-bottom:22px;border-bottom:1px solid var(--line);position:relative}.dot{width:9px;height:9px;border-radius:50%;background:#f18b8b}.dot:nth-child(2){background:#e9c56e}.dot:nth-child(3){background:var(--accent)}
+    .code{position:relative;margin:27px 0 0;font:.9rem/2 "SFMono-Regular",Consolas,monospace;color:#c8d5ea;white-space:pre-wrap}.kw{color:#c49cff}.fn{color:var(--accent)}.str{color:#f2c47b}.comment{color:#7788a2}
+    .code-note{position:relative;margin-top:22px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;color:var(--muted);font-size:.84rem}
+    section{padding:88px 0;border-top:1px solid rgba(171,190,220,.08)}.section-head{max-width:650px;margin-bottom:36px}.section-kicker{color:var(--accent);font-size:.73rem;text-transform:uppercase;letter-spacing:.17em;font-weight:800}
+    h2{font-size:clamp(2rem,4vw,3.1rem);letter-spacing:-.055em;line-height:1.1;margin:10px 0 14px}.section-intro{color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}.panel{background:linear-gradient(145deg,rgba(20,32,52,.9),rgba(15,23,38,.9));border:1px solid var(--line);border-radius:20px;padding:26px}
+    .panel p{color:var(--muted);margin:0 0 14px}.panel p:last-child{margin-bottom:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .fact{padding:16px;border-radius:14px;background:rgba(255,255,255,.035);border:1px solid var(--line)}.fact strong{display:block;color:var(--accent);font-size:1.25rem}.fact span{font-size:.83rem;color:var(--muted)}
+    .education-list{display:grid;gap:16px}.edu{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:start}.edu h3{margin:0;font-size:1.12rem}.edu .institution{color:var(--accent);font-size:.91rem;font-weight:650}.edu .meta{color:var(--muted);font-size:.86rem;text-align:right}.edu p{color:var(--muted);margin:10px 0 0;font-size:.92rem}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{position:relative;overflow:hidden;transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-5px);border-color:rgba(115,224,178,.45)}
+    .project-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.project-number{font: .82rem "SFMono-Regular",Consolas,monospace;color:var(--accent)}.project-icon{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:rgba(115,224,178,.1);color:var(--accent);font-size:1.2rem}
+    .project h3{margin:0 0 9px;font-size:1.18rem}.project p{color:var(--muted);font-size:.93rem;margin:0 0 17px}.tags{display:flex;flex-wrap:wrap;gap:7px}.tag{font-size:.75rem;padding:5px 9px;border:1px solid var(--line);border-radius:999px;color:#c3cee0;background:rgba(255,255,255,.025)}
+    .skill-groups{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill-group h3{font-size:1rem;margin:0 0 15px}.skill-group .tags{gap:8px}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.contact-card{display:flex;gap:14px;align-items:center;padding:16px 0;border-bottom:1px solid var(--line)}.contact-card:last-child{border:0}
+    .contact-icon{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center;border-radius:12px;background:rgba(115,224,178,.1);color:var(--accent)}
+    .contact-card small{display:block;color:var(--muted)}.contact-card a:hover{color:var(--accent)}
+    .contact-note{display:flex;flex-direction:column;justify-content:center;min-height:230px}.contact-note p{color:var(--muted)}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:translateY(0)}
+    .float{animation:float 6s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+    @media(max-width:820px){.hero{grid-template-columns:1fr;gap:34px;min-height:auto;padding:75px 0}.hero-card{max-width:600px}.about-grid{grid-template-columns:1fr}.skill-groups{grid-template-columns:1fr 1fr}}
+    @media(max-width:640px){.wrap{width:min(var(--max),calc(100% - 32px))}nav{min-height:66px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:66px;left:0;right:0;padding:18px 22px 22px;background:#0d1422;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:15px}.nav-links.open{display:flex}.hero{padding:66px 0 72px}h1{font-size:clamp(3rem,15vw,4.6rem)}.hero-card{min-height:350px;padding:20px}section{padding:68px 0}.project-grid,.contact-grid,.skill-groups{grid-template-columns:1fr}.edu{grid-template-columns:1fr}.edu .meta{text-align:left}.facts{grid-template-columns:1fr 1fr}.panel{padding:21px}}
+  </style>
+</head>
+<body>
+  <div class="nav-shell">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">MK<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <header class="wrap hero" id="home">
+      <div class="reveal visible">
+        <div class="eyebrow">Aspiring Python Developer · Data Science</div>
+        <h1>Hi, I'm<br><span class="gradient">Manjot Kaur.</span></h1>
+        <p class="hero-copy">I’m a Computer Science graduate with an MSc in Data Science, interested in building useful software and turning complex data into clear, meaningful insights.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-card float reveal" aria-label="Decorative Python code sample">
+        <div class="window-bar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div>
+        <div class="code"><span class="comment"># A little about me</span>
+<span class="kw">class</span> <span class="fn">Developer</span>:
+    name = <span class="str">"Manjot Kaur"</span>
+    focus = [<span class="str">"Python"</span>,
+             <span class="str">"Data Science"</span>,
+             <span class="str">"Problem Solving"</span>]
+
+    <span class="kw">def</span> <span class="fn">keep_learning</span>(self):
+        <span class="kw">return</span> <span class="str">"Always building."</span></div>
+        <div class="code-note">Curious by nature. Analytical by training. Focused on continuous learning.</div>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="section-kicker">01 / About me</div><h2>Curiosity meets code.</h2><p class="section-intro">A little about my background and what I bring to a team.</p></div>
+        <div class="about-grid">
+          <article class="panel reveal">
+            <p>I’m Manjot, a Data Science postgraduate and Computer Science graduate based in London. My academic work has given me experience across programming, machine learning, data analysis and visualisation.</p>
+            <p>I enjoy approaching problems methodically: understanding the data, choosing an appropriate technique, testing results and communicating what they mean. I’m keen to keep developing my Python skills and apply them to practical projects.</p>
+            <p>I'm currently looking to grow as a Python-focused developer, contribute to meaningful work and learn from collaborative engineering teams.</p>
+          </article>
+          <div class="facts reveal">
+            <div class="fact"><strong>MSc</strong><span>Data Science · Merit</span></div>
+            <div class="fact"><strong>BSc</strong><span>Computer Science · First Class Honours</span></div>
+            <div class="fact"><strong>2019–22</strong><span>Undergraduate study</span></div>
+            <div class="fact"><strong>London</strong><span>United Kingdom</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="section-kicker">02 / Education</div><h2>Learning is part of the process.</h2><p class="section-intro">Academic foundations in computing, data science and analytical methods.</p></div>
+        <div class="education-list">
+          <article class="panel edu reveal">
+            <div><h3>MSc Data Science</h3><div class="institution">Middlesex University · Merit</div><p>Modules included Visual Data Analysis; Legal, Ethical and Security Aspects of Data Science; Applied Data Analytics; Practical Big Data Handling; Cloud Distribution; Modelling, Regression and Machine Learning.</p></div>
+            <div class="meta">Postgraduate</div>
+          </article>
+          <article class="panel edu reveal">
+            <div><h3>BSc Computer Science</h3><div class="institution">Middlesex University · First Class Honours</div><p>2019–2022 · Modules included Artificial Intelligence, Advanced Web Development and Big Data, Individual Project, Testing and Verification, Software Engineering, Operating Systems and Networking, and Computer Science Fundamentals.</p></div>
+            <div class="meta">Undergraduate</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="section-kicker">03 / Selected projects</div><h2>Ideas explored through data.</h2><p class="section-intro">A selection of academic projects in predictive modelling, computer vision and data visualisation.</p></div>
+        <div class="project-grid">
+          <article class="panel project reveal">
+            <div class="project-top"><span class="project-number">PROJECT_01</span><span class="project-icon">⌁</span></div>
+            <h3>Life Expectancy Prediction</h3>
+            <p>Built and tuned predictive models using WHO health data from 193 countries to estimate life expectancy from a range of health factors. Compared Lasso, Ridge, Random Forest, Support Vector and regression approaches, reporting 92% accuracy in the project evaluation.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag">Regression</span><span class="tag">Model Evaluation</span></div>
+          </article>
+          <article class="panel project reveal">
+            <div class="project-top"><span class="project-number">PROJECT_02</span><span class="project-icon">▧</span></div>
+            <h3>CIFAR-10 Image Classification</h3>
+            <p>Developed a Convolutional Neural Network pipeline for image classification, achieving 82% accuracy on the CIFAR-10 dataset. Compared results against KNN, SVM, Naïve Bayes, Ridge and MLP baselines, and used regularisation to help prevent overfitting.</p>
+            <div class="tags"><span class="tag">Python</span><span class="tag">CNN</span><span class="tag">Computer Vision</span><span class="tag">Classification</span></div>
+          </article>
+          <article class="panel project reveal">
+            <div class="project-top"><span class="project-number">PROJECT_03</span><span class="project-icon">⌗</span></div>
+            <h3>Environmental Data Visualisation</h3>
+            <p>Analysed environmental data relating to chemical contamination, using Altair visualisations to investigate data quality, uncertainty, trends and anomalies, and to address focused analytical questions.</p>
+            <div class="tags"><span class="tag">Altair</span><span class="tag">Data Analysis</span><span class="tag">Visualisation</span></div>
+          </article>
+          <article class="panel project reveal">
+            <div class="project-top"><span class="project-number">PROJECT_04</span><span class="project-icon">▥</span></div>
+            <h3>Health Metrics Dashboard</h3>
+            <p>Created a Tableau data visualisation project using the NCD-RisC dataset, exploring global patterns across Body Mass Index (BMI), diabetes and blood pressure.</p>
+            <div class="tags"><span class="tag">Tableau</span><span class="tag">Data Storytelling</span><span class="tag">NCD-RisC</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="section-kicker">04 / Skills & tools</div><h2>Tools in my toolkit.</h2><p class="section-intro">A mix of programming, analytics and visualisation tools developed through study and projects.</p></div>
+        <div class="skill-groups">
+          <article class="panel skill-group reveal"><h3>Programming & data</h3><div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">NumPy</span><span class="tag">SQL</span><span class="tag">R</span><span class="tag">MATLAB</span></div></article>
+          <article class="panel skill-group reveal"><h3>Web & development</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Git · Familiar</span><span class="tag">Anaconda</span><span class="tag">Jupyter Notebook</span></div></article>
+          <article class="panel skill-group reveal"><h3>Analytics & visualisation</h3><div class="tags"><span class="tag">Tableau</span><span class="tag">Altair</span><span class="tag">Excel</span><span class="tag">Statistical Analysis</span><span class="tag">Data Visualisation</span><span class="tag">Machine Learning</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="section-kicker">05 / Contact</div><h2>Let’s start a conversation.</h2><p class="section-intro">Interested in opportunities, collaboration or a chat about technology and data? Feel free to reach out.</p></div>
+        <div class="contact-grid">
+          <div class="panel reveal">
+            <div class="contact-card"><span class="contact-icon">✉</span><div><small>Email</small><a href="mailto:manubasra96@gmail.com">manubasra96@gmail.com</a></div></div>
+            <div class="contact-card"><span class="contact-icon">☎</span><div><small>Phone</small><a href="tel:+447362231983">07362 231983</a></div></div>
+            <div class="contact-card"><span class="contact-icon">⌖</span><div><small>Location</small><span>London, United Kingdom</span></div></div>
+          </div>
+          <div class="panel contact-note reveal"><div class="eyebrow">Open to opportunities</div><h3 style="font-size:1.5rem;margin:8px 0">Building the next step.</h3><p>I’m keen to connect with people and teams working on software, Python development and data-driven projects.</p><a class="btn btn-primary" href="mailto:manubasra96@gmail.com?subject=Hello%20Manjot">Send me an email ↗</a></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> Manjot Kaur</span><span>Designed & built with curiosity.</span></div></footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = links.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.textContent = open ? '✕' : '☰';
+    });
+    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.textContent = '☰';
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold: 0.12});
+    document.querySelectorAll('.reveal:not(.visible)').forEach(el => observer.observe(el));
+    const sections = document.querySelectorAll('main section');
+    const navLinks = document.querySelectorAll('.nav-links a');
+    const navObserver = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(link => link.classList.toggle('active', link.getAttribute('href') === '#' + entry.target.id));
+        }
+      });
+    }, {rootMargin: '-35% 0px -55% 0px'});
+    sections.forEach(section => navObserver.observe(section));
+  </script>
+</body>
+</html>
